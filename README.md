@@ -19,6 +19,8 @@ L'application permettra aux utilisateurs de :
 
 ## 📦 Livrables du projet
 
+[![Google Drive - Dossier P12](https://img.shields.io/badge/Google_Drive-Dossier_P12_%E2%80%94_Livrables-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1ZXG1_Bt-zr6bAOL18VKWMAHtAHKE32oq?usp=sharing)
+
 ### 📎 Liens Google Drive
 
 - **1. Backlog** — [Scanu_David_1_backlog_012026](https://docs.google.com/spreadsheets/d/14xa_kE5bZ63KQeXGOPWKTYDGqbpyTMbLt2MfNK26L0E/edit?usp=sharing)
