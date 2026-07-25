@@ -27,9 +27,9 @@ L'application permettra aux utilisateurs de :
 
 ### 📎 Liens GitHub
 
-- **1. Backlog** — [Scanu_David_1_backlog_012026]()
-- **2. Tableur** (Chiffrage, RGPD, Risques) — [Scanu_David_2_tableur_012026]()
-- **3. Présentation COMEX** — [Scanu_David_3_presentation_012026]()
+- **1. Backlog** — [Scanu_David_1_backlog_012026.xlsx](livrables/Scanu_David_1_backlog_012026.xlsx) ([PDF](livrables/Scanu_David_1_backlog_012026.pdf))
+- **2. Tableur** (Chiffrage, RGPD, Risques) — [Scanu_David_2_tableur_012026.xlsx](livrables/Scanu_David_2_tableur_012026.xlsx) ([PDF](livrables/Scanu_David_2_tableur_012026.pdf))
+- **3. Présentation COMEX** — [Scanu_David_3_presentation_012026.pptx](livrables/Scanu_David_3_presentation_012026.pptx) ([PDF](livrables/Scanu_David_3_presentation_012026.pdf))
 
 
 ## 🎯 Objectifs du projet
