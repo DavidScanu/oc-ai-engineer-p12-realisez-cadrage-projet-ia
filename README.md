@@ -1,4 +1,4 @@
-# 📱 Fashion-Insta - Application de Recommandation Vestimentaire par IA
+# Projet 12 : Réaliser le cadrage complet d'un projet IA
 
 [![SCRUM](https://img.shields.io/badge/Méthodologie-SCRUM-green)](https://www.scrum.org/)
 [![RGPD](https://img.shields.io/badge/Conformité-RGPD-red)](https://www.cnil.fr/)
@@ -6,16 +6,31 @@
 [![Azure](https://img.shields.io/badge/Azure-Cloud-0089D6?logo=microsoft-azure)](https://azure.microsoft.com/)
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 
-> 🎓 OpenClassrooms • Parcours [AI Engineer](https://openclassrooms.com/fr/paths/795-ai-engineer) | 👋 *Étudiant* : [David Scanu](https://www.linkedin.com/in/davidscanu14/)
+> 🎓 OpenClassrooms • Parcours [AI Engineer](https://openclassrooms.com/fr/paths/795-ai-engineer) | 👋 *Étudiant* : [David Scanu](https://david-scanu-my-blog.vercel.app/business-card)
 
-## 📋 Vue d'ensemble
+## 📱 Fashion-Insta - Application de Recommandation Vestimentaire par IA
 
-Ce projet consiste à réaliser le **cadrage complet d'un projet IA** pour Fashion-Insta, une entreprise de mode qui souhaite développer une application mobile de recommandation d'articles vestimentaires basée sur l'intelligence artificielle.
+Ce projet consiste à **réaliser le cadrage complet d'un projet IA** pour Fashion-Insta, une entreprise de mode qui souhaite développer une application mobile de recommandation d'articles vestimentaires basée sur l'intelligence artificielle.
 
 L'application permettra aux utilisateurs de :
 - Prendre des photos avec leurs vêtements favoris
 - Recevoir des recommandations personnalisées d'articles du même style
 - Découvrir des produits adaptés à leurs préférences et aux tendances actuelles
+
+## 📦 Livrables du projet
+
+### 📎 Liens Google Drive
+
+- **1. Backlog** — [Scanu_David_1_backlog_012026](https://docs.google.com/spreadsheets/d/14xa_kE5bZ63KQeXGOPWKTYDGqbpyTMbLt2MfNK26L0E/edit?usp=sharing)
+- **2. Tableur** (Chiffrage, RGPD, Risques) — [Scanu_David_2_tableur_012026](https://docs.google.com/spreadsheets/d/1LYovvnHN7b8ouNg9JsTqlq1exCl1tFn04es91NssELQ/edit?usp=sharing)
+- **3. Présentation COMEX** — [Scanu_David_3_presentation_012026](https://docs.google.com/presentation/d/1_GQjHwTG0tXMtJwjmSnFfAvBAAMlmGDQ0gubjjCvA9M/edit?usp=sharing)
+
+### 📎 Liens GitHub
+
+- **1. Backlog** — [Scanu_David_1_backlog_012026]()
+- **2. Tableur** (Chiffrage, RGPD, Risques) — [Scanu_David_2_tableur_012026]()
+- **3. Présentation COMEX** — [Scanu_David_3_presentation_012026]()
+
 
 ## 🎯 Objectifs du projet
 
@@ -307,16 +322,25 @@ La soutenance devant le COMEX se déroule en 3 phases :
 - **Outils** : Excel, PowerPoint
 - **Frameworks** : MoSCoW (priorisation), Spectre 7D (analyse des risques)
 
-## 📌 Contexte pédagogique
+## 📌 Contexte pédagogique et formation
 
-Ce projet est le **dernier projet du parcours AI Engineer** d'OpenClassrooms. Il synthétise l'ensemble des compétences acquises durant la formation :
+Ce projet est le **Projet 12 : Réalisez le cadrage d'un projet IA** d'OpenClassrooms. Il synthétise l'ensemble des compétences acquises durant la formation :
 - Gestion de projet IA
 - Méthodologie Agile
 - Conformité et éthique
 - Analyse des risques
 - Dimensionnement et rentabilité
 
-## A propos 
+### Liens utiles
 
-Projet développé par [David Scanu](https://www.linkedin.com/in/davidscanu14/) dans le cadre du parcours [AI Engineer](https://openclassrooms.com/fr/paths/795-ai-engineer) d'OpenClassrooms :  
-*Projet 12 - Réalisez le cadrage d'un projet IA*.
+- [Parcours AI Engineer — OpenClassrooms](https://openclassrooms.com/fr/paths/795-ai-engineer)
+- [RNCP37431 — Expert en data science](https://www.francecompetences.fr/recherche/rncp/37431/)
+
+## À propos de David Scanu
+
+Projet développé par [David Scanu](https://david-scanu-my-blog.vercel.app/business-card) dans le cadre du parcours [AI Engineer](https://openclassrooms.com/fr/paths/795-ai-engineer) d'OpenClassrooms :  
+
+- [Carte de visite](https://david-scanu-my-blog.vercel.app/business-card)
+- [Curriculum vitae](https://david-scanu-my-blog.vercel.app/cv)
+- [Profil LinkedIn](https://www.linkedin.com/in/davidscanu14/)
+- [GitHub](https://github.com/DavidScanu)
