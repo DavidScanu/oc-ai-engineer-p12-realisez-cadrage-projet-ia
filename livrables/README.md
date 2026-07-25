@@ -18,10 +18,20 @@ Ce projet consiste à **réaliser le cadrage complet d'un projet IA** pour Fashi
 
 ## 📎 Liens des livrables
 
-### Livrables du projet
+### Livrables du projet (Google Drive)
 - **1. Backlog** — [Scanu_David_1_backlog_012026](https://docs.google.com/spreadsheets/d/14xa_kE5bZ63KQeXGOPWKTYDGqbpyTMbLt2MfNK26L0E/edit?usp=sharing)
 - **2. Tableur** (Chiffrage, RGPD, Risques) — [Scanu_David_2_tableur_012026](https://docs.google.com/spreadsheets/d/1LYovvnHN7b8ouNg9JsTqlq1exCl1tFn04es91NssELQ/edit?usp=sharing)
 - **3. Présentation COMEX** — [Scanu_David_3_presentation_012026](https://docs.google.com/presentation/d/1_GQjHwTG0tXMtJwjmSnFfAvBAAMlmGDQ0gubjjCvA9M/edit?usp=sharing)
+
+### Livrables du projet (GitHub) [XLSX/PPTX]
+- **1. Backlog** — [Scanu_David_1_backlog_012026.xlsx](Scanu_David_1_backlog_012026.xlsx)
+- **2. Tableur** (Chiffrage, RGPD, Risques) — [Scanu_David_2_tableur_012026.xlsx](Scanu_David_2_tableur_012026.xlsx)
+- **3. Présentation COMEX** — [Scanu_David_3_presentation_012026.pptx](Scanu_David_3_presentation_012026.pptx)
+
+### Livrables du projet (GitHub) [PDF]
+- **1. Backlog** — [Scanu_David_1_backlog_012026](Scanu_David_1_backlog_012026.xlsx) ([PDF](Scanu_David_1_backlog_012026.pdf))
+- **2. Tableur** (Chiffrage, RGPD, Risques) — [Scanu_David_2_tableur_012026](Scanu_David_2_tableur_012026.xlsx) ([PDF](Scanu_David_2_tableur_012026.pdf))
+- **3. Présentation COMEX** — [Scanu_David_3_presentation_012026](Scanu_David_3_presentation_012026.pptx) ([PDF](Scanu_David_3_presentation_012026.pdf))
 
 ### À propos de David Scanu
 - [Carte de visite](https://david-scanu-my-blog.vercel.app/business-card)
